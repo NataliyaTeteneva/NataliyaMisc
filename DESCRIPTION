@@ -1,0 +1,27 @@
+Package: NataliyaMisc
+Title: Miscellaneous Functions
+Version: 0.0.1.0000
+Authors@R: 
+    person(given = "Nataliya",
+           family = "Teteneva",
+           role = c("aut", "cre"),
+           email = "natalyateteneva@gmail.com",
+           comment = c(ORCID = "YOUR-ORCID-ID"))
+Description: I'm tired of copy-pasting the functions from script to script so they'll be here from now on.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
+Suggests: 
+    testthat (>= 3.0.0)
+Imports: 
+    dplyr,
+    tidyr,
+    magrittr,
+    openxlsx,
+    purrr,
+    rlang
+Config/testthat/edition: 3
+Depends: 
+    R (>= 2.10)
